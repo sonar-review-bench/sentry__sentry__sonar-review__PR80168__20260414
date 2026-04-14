@@ -169,9 +169,9 @@
     "typescript": "^5.6.3",
     "u2f-api": "1.0.10",
     "url-loader": "^4.1.1",
-    "webpack": "5.94.0",
-    "webpack-cli": "5.1.4",
-    "webpack-remove-empty-scripts": "^1.0.4",
+    "webpack": "5.106.1",
+    "webpack-cli": "7.0.2",
+    "webpack-remove-empty-scripts": "^1.1.1",
     "zxcvbn": "^4.4.2"
   },
   "devDependencies": {
@@ -203,7 +203,7 @@
     "stylelint-config-recommended": "^14.0.0",
     "terser": "5.31.6",
     "tsconfig-paths": "^4.2.0",
-    "webpack-dev-server": "5.1.0"
+    "webpack-dev-server": "5.2.3"
   },
   "resolutions": {
     "react-mentions/@babel/runtime": "*"
